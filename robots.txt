@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /cgi-bin/
+
+Sitemap: https://curssor1-collab.github.io/uteplitel-calculator/sitemap.xml
+
+# Для Яндекса отдельно
+User-agent: Yandex
+Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign

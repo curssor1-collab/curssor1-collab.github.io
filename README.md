@@ -1,2 +1,2 @@
-# curssor1-collab.github.io
+# uteplitel-calculator
 Калькулятор толщины утеплителя по СНиПам
